@@ -10,7 +10,6 @@ import Patients from "./pages/Patients";
 import Prescriptions from "./pages/Prescriptions";
 import Billing from "./pages/Billing";
 import Teleconsult from "./pages/Teleconsult";
-import DigitalRx from "./pages/DigitalRx";
 import NotFound from "./pages/NotFound";
 import { ThemeProvider } from "next-themes";
 
@@ -31,7 +30,6 @@ const App = () => (
               <Route path="/prescriptions" element={<Prescriptions />} />
               <Route path="/billing" element={<Billing />} />
               <Route path="/teleconsult" element={<Teleconsult />} />
-              <Route path="/digital-rx" element={<DigitalRx />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
           </AppLayout>

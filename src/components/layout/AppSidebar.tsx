@@ -28,7 +28,6 @@ const menuItems = [
   { title: "Prescriptions", url: "/prescriptions", icon: FileText },
   { title: "Billing", url: "/billing", icon: Receipt },
   { title: "Teleconsultation", url: "/teleconsult", icon: Video },
-  { title: "Digital Rx", url: "/digital-rx", icon: FileText },
 ]
 
 export function AppSidebar() {

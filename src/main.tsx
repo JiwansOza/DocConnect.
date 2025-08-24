@@ -4,15 +4,15 @@ import { ClerkProvider } from '@clerk/clerk-react'
 import App from './App.tsx'
 import './index.css'
 
-const CLERK_PUBLISHABLE_KEY = import.meta.env.VITE_CLERK_PUBLISHABLE_KEY as string
+const PUBLISHABLE_KEY = "pk_test_dW5pdGVkLW9yY2EtOTIuY2xlcmsuYWNjb3VudHMuZGV2JA"
 
-if (!CLERK_PUBLISHABLE_KEY) {
-  throw new Error("Missing Clerk Publishable Key (VITE_CLERK_PUBLISHABLE_KEY)")
+if (!PUBLISHABLE_KEY) {
+  throw new Error("Missing Clerk Publishable Key")
 }
 
 createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
-    <ClerkProvider publishableKey={CLERK_PUBLISHABLE_KEY}>
+    <ClerkProvider publishableKey={PUBLISHABLE_KEY}>
       <App />
     </ClerkProvider>
   </React.StrictMode>
